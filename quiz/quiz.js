@@ -2,8 +2,9 @@
 (function () {
   "use strict";
 
-  var TARIFFS = "../#tariffs";
-  var DIRECT = "https://ig.me/m/astrologin160";
+  var links = window.ASTRO_LINKS || {};
+  var PORTRAIT = (links.portrait || "https://link.payform.ru/?paymentLinkId=a8bd2962-6999-4618-afd3-ef3981c839b2").trim();
+  var DIRECT = (links.contact || "https://ig.me/m/astrologin160").trim();
 
   var SIGNS = [
     ["♈", "Овен"], ["♉", "Телец"], ["♊", "Близнецы"], ["♋", "Рак"],
@@ -202,7 +203,7 @@
           '<li>Что мешает близости и что помогает</li>' +
           '<li>Вопросы к себе и мягкие практики</li>' +
         '</ul>' +
-        '<a class="btn btn--gold btn--block" id="btn-tariffs" href="' + TARIFFS + '">Смотреть «Любовный портрет 2027»</a>' +
+        '<a class="btn btn--gold btn--block" id="btn-portrait" href="' + esc(PORTRAIT) + '" rel="noopener">Получить портрет</a>' +
         '<a class="btn btn--ghost btn--block" id="btn-direct" href="' + DIRECT + '" rel="noopener">Написать в директ</a>' +
       '</div>' +
       '<p class="qnote">Развлекательный формат, не является прогнозом.</p>' +
